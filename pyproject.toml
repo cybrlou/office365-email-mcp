@@ -20,8 +20,8 @@ dev = ["ruff>=0.6.0"]
 office365-email-mcp = "office365_email_mcp.server:main"
 
 [project.urls]
-Homepage = "https://github.com/cybrtch/office365-email-mcp"
-Issues = "https://github.com/cybrtch/office365-email-mcp/issues"
+Homepage = "https://github.com/cybrlou/office365-email-mcp"
+Issues = "https://github.com/cybrlou/office365-email-mcp/issues"
 
 [build-system]
 requires = ["hatchling"]
